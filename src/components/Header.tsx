@@ -203,8 +203,8 @@ export function Header({
           {logo}
         </NavLink>
 
-        <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-6 text-[0.8125rem] xl:gap-7">
+        <nav aria-label="Main" className="hidden xl:block">
+          <ul className="flex items-center gap-6 text-[0.8125rem] whitespace-nowrap 2xl:gap-7">
             {items.map((item) =>
               item.children?.length ? (
                 <Dropdown
@@ -245,7 +245,7 @@ export function Header({
           </NavLink>
           <button
             type="button"
-            className="flex size-11 flex-col items-center justify-center gap-1.5 lg:hidden"
+            className="flex size-11 flex-col items-center justify-center gap-1.5 xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? closeLabel : menuLabel}
@@ -264,7 +264,7 @@ export function Header({
       <div
         id="mobile-menu"
         inert={!open}
-        className={`border-line bg-paper absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto border-t duration-300 ease-out motion-reduce:transition-none lg:hidden ${
+        className={`border-line bg-paper absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto border-t duration-300 ease-out motion-reduce:transition-none xl:hidden ${
           open
             ? 'visible translate-y-0 opacity-100 transition-[opacity,translate]'
             : 'invisible -translate-y-2 opacity-0 transition-[opacity,translate,visibility]'
