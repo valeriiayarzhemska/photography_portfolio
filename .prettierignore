@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+pnpm-lock.yaml
+public
+src/content/photos.generated.json
+
+# Docs are written by hand; keep their formatting as-is
+*.md
