@@ -831,6 +831,83 @@
       ]
     },
     {
+      "folder": "crouton",
+      "slug": "crouton",
+      "group": "lookbok-campaign",
+      "photos": [
+        {
+          "key": "portfolio/brands/crouton/dsc00359|8608160|1796469380483",
+          "file": "DSC00359 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc00359-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc00359-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc00359-480.webp 480w, /photos/portfolio/brands/crouton/dsc00359-960.webp 960w, /photos/portfolio/brands/crouton/dsc00359-1600.webp 1600w",
+          "width": 3422,
+          "height": 5133,
+          "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZwAAXFsQyEBNYaWPEH071IAA/ujfRldH76UviWQ3F5pkBcwVYUUTLOW218WTJEpcJX64it+gAyuL4ym4OyHn7yRxoa3pyjl6oOXCtnFH3NqczosOQJ3cVqkfR0ywoI+qxQAAAAA="
+        },
+        {
+          "key": "portfolio/brands/crouton/dsc00375|7196102|1796469522994",
+          "file": "DSC00375 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc00375-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc00375-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc00375-480.webp 480w, /photos/portfolio/brands/crouton/dsc00375-960.webp 960w, /photos/portfolio/brands/crouton/dsc00375-1600.webp 1600w",
+          "width": 3272,
+          "height": 4909,
+          "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoQABgAPu1kqk2ppaQiMAgBMB2JaQDMHBuMPR5nllSYBwAA/u6fRK9wQr4q9/GMlZEDK6BDVss3LF0gcoHksEVfLYbmOQ8EOIPLZPRJZn+395XHg0HWhxRLdqVKoywYknpPQQRQAD0HigAA"
+        },
+        {
+          "key": "portfolio/brands/crouton/dsc00407|8867804|1796469523043",
+          "file": "DSC00407 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc00407-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc00407-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc00407-480.webp 480w, /photos/portfolio/brands/crouton/dsc00407-960.webp 960w, /photos/portfolio/brands/crouton/dsc00407-1600.webp 1600w",
+          "width": 3377,
+          "height": 5066,
+          "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1iqk4ppaQiMAgBMB2JZwAASoufPhEkwZoovu2kwAD+7L8E+X0cPOQcp5TajhXAnOCV1J5B34sL7BRkRmPeDdTpodFjFQCQb7FT7tqwQNPNaikrBZLLO+RYJbPUW5+hF2+hgFhgMVEZYej44iqUDI8AQAA="
+        },
+        {
+          "key": "portfolio/brands/crouton/dsc00515|7288322|1796469523079",
+          "file": "DSC00515 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc00515-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc00515-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc00515-480.webp 480w, /photos/portfolio/brands/crouton/dsc00515-960.webp 960w, /photos/portfolio/brands/crouton/dsc00515-1600.webp 1600w",
+          "width": 3509,
+          "height": 5264,
+          "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAAPR5MYU6yYcCIAADeWWZEVUzA9OcaL+DIjoxBMYu0B0yg1Y7exGNAHC4ZoZP4RQlwhA+DD+nd5pMieSqZm7HLggn65DiJFS92KGmkBgAA"
+        },
+        {
+          "key": "portfolio/brands/crouton/dsc00522|6088190|1796469523116",
+          "file": "DSC00522 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc00522-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc00522-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc00522-480.webp 480w, /photos/portfolio/brands/crouton/dsc00522-960.webp 960w, /photos/portfolio/brands/crouton/dsc00522-1600.webp 1600w",
+          "width": 3269,
+          "height": 4903,
+          "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JaQAASrillqnF+PeFmC3IAP6VCRnLLaBOB3K5ZKJ3WKdk4g2tf/KuFJg6MMn/19UQDEJtQw6hgS8eVHgn4/T8FOi3ftIWkshwU6P2b01IqwNgNgcAAA=="
+        },
+        {
+          "key": "portfolio/brands/crouton/dsc00541|6702783|1796469523156",
+          "file": "DSC00541 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc00541-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc00541-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc00541-480.webp 480w, /photos/portfolio/brands/crouton/dsc00541-960.webp 960w, /photos/portfolio/brands/crouton/dsc00541-1600.webp 1600w",
+          "width": 3367,
+          "height": 5050,
+          "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAARnNayWZsifK8AP7gz9NkB6jdBdQ4gGRwzmbHVQvkiAZ3C6ii6hO1RKafL4wV2lH+iDG1CH+bCKv6ALEHyOAAAA=="
+        },
+        {
+          "key": "portfolio/brands/crouton/dsc06556|7229530|1796469523203",
+          "file": "DSC06556 копія.jpg",
+          "src": "/photos/portfolio/brands/crouton/dsc06556-960.webp",
+          "srcLarge": "/photos/portfolio/brands/crouton/dsc06556-1600.webp",
+          "srcSet": "/photos/portfolio/brands/crouton/dsc06556-480.webp 480w, /photos/portfolio/brands/crouton/dsc06556-960.webp 960w, /photos/portfolio/brands/crouton/dsc06556-1600.webp 1600w",
+          "width": 3643,
+          "height": 5465,
+          "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAAPSjdXFRqtGyo4CAA/eKZ95zdqYjYbJISP0qhhHTKETVnlgiE1QmxeDmeqEQ4eNEqcbejt1znBwFb5VUUj23Tr5ymlNfbmIx3U1mZ4AAA"
+        }
+      ]
+    },
+    {
       "folder": "crouton1",
       "slug": "crouton1",
       "group": "lookbok-campaign",
@@ -1672,84 +1749,6 @@
           "width": 5686,
           "height": 3791,
           "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJZwAAxORRhOWAAD+9+rPAT4eGkzFCYOzWahsA51IG0BXtFt6+w2O0td94w8zSYJU5p/1UORKNK5HPCAAAA=="
-        }
-      ]
-    },
-
-    {
-      "folder": "crouton",
-      "slug": "crouton",
-      "group": "lookbok-campaign",
-      "photos": [
-        {
-          "key": "portfolio/brands/crouton/dsc00359|8608160|1796469380483",
-          "file": "DSC00359 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc00359-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc00359-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc00359-480.webp 480w, /photos/portfolio/brands/crouton/dsc00359-960.webp 960w, /photos/portfolio/brands/crouton/dsc00359-1600.webp 1600w",
-          "width": 3422,
-          "height": 5133,
-          "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZwAAXFsQyEBNYaWPEH071IAA/ujfRldH76UviWQ3F5pkBcwVYUUTLOW218WTJEpcJX64it+gAyuL4ym4OyHn7yRxoa3pyjl6oOXCtnFH3NqczosOQJ3cVqkfR0ywoI+qxQAAAAA="
-        },
-        {
-          "key": "portfolio/brands/crouton/dsc00375|7196102|1796469522994",
-          "file": "DSC00375 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc00375-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc00375-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc00375-480.webp 480w, /photos/portfolio/brands/crouton/dsc00375-960.webp 960w, /photos/portfolio/brands/crouton/dsc00375-1600.webp 1600w",
-          "width": 3272,
-          "height": 4909,
-          "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoQABgAPu1kqk2ppaQiMAgBMB2JaQDMHBuMPR5nllSYBwAA/u6fRK9wQr4q9/GMlZEDK6BDVss3LF0gcoHksEVfLYbmOQ8EOIPLZPRJZn+395XHg0HWhxRLdqVKoywYknpPQQRQAD0HigAA"
-        },
-        {
-          "key": "portfolio/brands/crouton/dsc00407|8867804|1796469523043",
-          "file": "DSC00407 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc00407-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc00407-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc00407-480.webp 480w, /photos/portfolio/brands/crouton/dsc00407-960.webp 960w, /photos/portfolio/brands/crouton/dsc00407-1600.webp 1600w",
-          "width": 3377,
-          "height": 5066,
-          "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1iqk4ppaQiMAgBMB2JZwAASoufPhEkwZoovu2kwAD+7L8E+X0cPOQcp5TajhXAnOCV1J5B34sL7BRkRmPeDdTpodFjFQCQb7FT7tqwQNPNaikrBZLLO+RYJbPUW5+hF2+hgFhgMVEZYej44iqUDI8AQAA="
-        },
-        {
-          "key": "portfolio/brands/crouton/dsc00515|7288322|1796469523079",
-          "file": "DSC00515 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc00515-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc00515-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc00515-480.webp 480w, /photos/portfolio/brands/crouton/dsc00515-960.webp 960w, /photos/portfolio/brands/crouton/dsc00515-1600.webp 1600w",
-          "width": 3509,
-          "height": 5264,
-          "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAAPR5MYU6yYcCIAADeWWZEVUzA9OcaL+DIjoxBMYu0B0yg1Y7exGNAHC4ZoZP4RQlwhA+DD+nd5pMieSqZm7HLggn65DiJFS92KGmkBgAA"
-        },
-        {
-          "key": "portfolio/brands/crouton/dsc00522|6088190|1796469523116",
-          "file": "DSC00522 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc00522-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc00522-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc00522-480.webp 480w, /photos/portfolio/brands/crouton/dsc00522-960.webp 960w, /photos/portfolio/brands/crouton/dsc00522-1600.webp 1600w",
-          "width": 3269,
-          "height": 4903,
-          "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JaQAASrillqnF+PeFmC3IAP6VCRnLLaBOB3K5ZKJ3WKdk4g2tf/KuFJg6MMn/19UQDEJtQw6hgS8eVHgn4/T8FOi3ftIWkshwU6P2b01IqwNgNgcAAA=="
-        },
-        {
-          "key": "portfolio/brands/crouton/dsc00541|6702783|1796469523156",
-          "file": "DSC00541 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc00541-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc00541-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc00541-480.webp 480w, /photos/portfolio/brands/crouton/dsc00541-960.webp 960w, /photos/portfolio/brands/crouton/dsc00541-1600.webp 1600w",
-          "width": 3367,
-          "height": 5050,
-          "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAARnNayWZsifK8AP7gz9NkB6jdBdQ4gGRwzmbHVQvkiAZ3C6ii6hO1RKafL4wV2lH+iDG1CH+bCKv6ALEHyOAAAA=="
-        },
-        {
-          "key": "portfolio/brands/crouton/dsc06556|7229530|1796469523203",
-          "file": "DSC06556 копія.jpg",
-          "src": "/photos/portfolio/brands/crouton/dsc06556-960.webp",
-          "srcLarge": "/photos/portfolio/brands/crouton/dsc06556-1600.webp",
-          "srcSet": "/photos/portfolio/brands/crouton/dsc06556-480.webp 480w, /photos/portfolio/brands/crouton/dsc06556-960.webp 960w, /photos/portfolio/brands/crouton/dsc06556-1600.webp 1600w",
-          "width": 3643,
-          "height": 5465,
-          "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAAPSjdXFRqtGyo4CAA/eKZ95zdqYjYbJISP0qhhHTKETVnlgiE1QmxeDmeqEQ4eNEqcbejt1znBwFb5VUUj23Tr5ymlNfbmIx3U1mZ4AAA"
         }
       ]
     }
@@ -3242,14 +3241,14 @@
           "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOhxAAFVmyXXIrqzx7F0EAA/t7teoSF/CXy5+DAer5lwGUGCb8Fgt4jFMu3CR31mMib0mu2KlDgUdItyqu1zs7BFoQ4BL8YbJyFcKHFGMPh9kUyhxlO0R4qywLlWPfS+TTQ2ARIuGk13/PaZNAp33m+PAc6KqYkDG1aHUfRRT1agfoKuVKsueEhZqM9X8uib/FFJx78sAAA"
         },
         {
-          "key": "portfolio/personal/margo/dsc05596-copy|10832032|1796473870043",
+          "key": "portfolio/personal/margo/dsc05596-copy|8024484|1796667284760",
           "file": "DSC05596 copy.jpg",
           "src": "/photos/portfolio/personal/margo/dsc05596-copy-960.webp",
           "srcLarge": "/photos/portfolio/personal/margo/dsc05596-copy-1600.webp",
           "srcSet": "/photos/portfolio/personal/margo/dsc05596-copy-480.webp 480w, /photos/portfolio/personal/margo/dsc05596-copy-960.webp 960w, /photos/portfolio/personal/margo/dsc05596-copy-1600.webp 1600w",
-          "width": 3887,
-          "height": 5830,
-          "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQAgCdASoQABgAA4BaJYwAAp1M6bndEXW1hYWTAAD+7WGpNLpCh8m8GW/BaW2eAEYG7AZNWUC73Ljy5Ch3P7jBcfdLB7ia5C6uylMB36l9F5uhgsw3e8XklsABN0O9d7Ewe6pU5xo+B1TtSDUgAAAA"
+          "width": 3219,
+          "height": 4827,
+          "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABgAPu1qrU8ppiQiMAgBMB2JYwAASfo5NPh15R5k0gAA/uc/KCXkEraS1SwdIYoFWIO3OpYMYwlSYcxynrOQbQoHv5bDAEeAou0ms73ZSOoExaf6Jv7yZ9plvpF/gh3tgaErT4c/g1h2jZTLvf3uyhC7kzhEDhON8sHPDpzaaDeQAAA="
         },
         {
           "key": "portfolio/personal/margo/dsc05775-copy-1|11452788|1796473869935",
