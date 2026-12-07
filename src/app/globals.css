@@ -19,7 +19,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    /* Exactly the sticky header (h-16 + 1px border): sections start right under it. */
+    scroll-padding-top: calc(4rem + 1px);
     -webkit-text-size-adjust: 100%;
   }
 
