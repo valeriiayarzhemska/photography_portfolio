@@ -39,7 +39,7 @@
 
 ## Етап 2 — Запуск 🚀
 
-- [ ] Задеплоїти на Cloudflare Pages ([інструкція](docs/DEPLOY.md))
+- [ ] Задеплоїти на Cloudflare ([інструкція](docs/DEPLOY.md))
 - [ ] Вписати `NEXT_PUBLIC_SITE_URL` у змінні середовища Cloudflare
 - [ ] Перевірити прев'ю посилання в Telegram / Instagram DM
 - [ ] Поставити посилання в шапку Instagram

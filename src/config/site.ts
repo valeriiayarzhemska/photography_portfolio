@@ -3,10 +3,15 @@
  * contacts, social links, Search Console code.
  */
 export const site = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000').replace(
-    /\/$/,
-    '',
-  ),
+  /**
+   * Public address, for canonical links, sitemap and link previews. Set
+   * NEXT_PUBLIC_SITE_URL in the Cloudflare build variables when it changes
+   * (e.g. a custom domain); without it, the live address below is used.
+   */
+  url: (
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    'https://photographer.valeriia-yarzhemska.workers.dev'
+  ).replace(/\/$/, ''),
   /** Wordmark in the header and footer, the same in both languages. */
   logo: 'Valeriia Y.',
   founded: 2018,

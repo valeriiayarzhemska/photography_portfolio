@@ -1,19 +1,19 @@
 # Як задеплоїти й тримати сайт живим безкоштовно
 
-Сайт збирається у звичайні статичні файли (HTML, CSS, JS, фото). Сервера немає, тож нічого не «засинає», не падає і не потребує оплати. Хостинг: **Cloudflare Pages**, безкоштовний план.
+Сайт збирається у звичайні статичні файли (HTML, CSS, JS, фото). Сервера немає, тож нічого не «засинає», не падає і не потребує оплати. Хостинг: **Cloudflare** (Worker зі статичними файлами), безкоштовний план.
 
-**Чому Cloudflare Pages, а не Vercel чи GitHub Pages:**
+**Чому Cloudflare, а не Vercel чи GitHub Pages:**
 
-| | Cloudflare Pages | Vercel Hobby | GitHub Pages |
+| | Cloudflare | Vercel Hobby | GitHub Pages |
 |---|---|---|---|
 | Ціна | $0 | $0 | $0 |
 | Комерційне використання | ✅ дозволено | ❌ тільки некомерційне за умовами | ⚠️ не для комерції |
 | Трафік | без ліміту | 100 GB/міс | 100 GB/міс |
-| Адреса | `назва.pages.dev` | `назва.vercel.app` | `логін.github.io/репо` |
+| Адреса | `назва.акаунт.workers.dev` | `назва.vercel.app` | `логін.github.io/репо` |
 
 Сайт фотографки продає послуги, а це комерція, тому Cloudflare — найчесніший безкоштовний варіант.
 
-> Назви кнопок у панелі Cloudflare іноді змінюються. Якщо щось виглядає інакше, шукайте «Pages» і «Connect to Git».
+> Назви кнопок у панелі Cloudflare іноді змінюються. Якщо щось виглядає інакше, шукайте «Workers & Pages» та «Import a repository».
 
 ---
 
@@ -27,28 +27,27 @@ git push -u origin main
 
 ## 2. Створіть проєкт у Cloudflare
 
+Cloudflare тепер створює такі проєкти як **Worker зі статичними файлами**. Що саме віддавати, описано у [`wrangler.jsonc`](../wrangler.jsonc): файли з папки `out/`, а невідомі адреси отримують сторінку 404.
+
 1. Зареєструйтесь на [dash.cloudflare.com](https://dash.cloudflare.com/sign-up). Картка не потрібна.
-2. **Workers & Pages** → **Create** → вкладка **Pages** → **Connect to Git**.
-3. Дайте доступ до GitHub і оберіть репозиторій `photography_portfolio`.
+2. **Workers & Pages** → **Create** → **Import a repository** → оберіть репозиторій `photography_portfolio`.
+3. **Project name** має збігатися з `name` у `wrangler.jsonc`. Зараз це `photographer`.
 4. Налаштування збірки:
 
    | Поле | Значення |
    |---|---|
-   | Production branch | `main` |
-   | Framework preset | `Next.js (Static HTML Export)` |
    | Build command | `pnpm build` |
-   | Build output directory | `out` |
+   | Deploy command | `npx wrangler deploy` |
 
-5. **Environment variables** → додайте:
+5. **Settings** → **Build** → **Variables and secrets**. Саме тут, не в «Runtime variables»: адреса вшивається в сторінки під час збірки.
 
    | Змінна | Значення |
    |---|---|
-   | `NEXT_PUBLIC_SITE_URL` | `https://назва-проєкту.pages.dev`, без `/` у кінці |
    | `NODE_VERSION` | `24` |
+   | `PNPM_VERSION` | `11.23.0` |
+   | `NEXT_PUBLIC_SITE_URL` | адреса сайту без `/` у кінці; необов'язково, поки сайт на `https://photographer.valeriia-yarzhemska.workers.dev` (вона вже прописана в `src/config/site.ts`) |
 
-   `NEXT_PUBLIC_SITE_URL` потрібна для SEO: canonical-посилань, sitemap і прев'ю посилань у месенджерах. Назва проєкту видна ще до першого деплою, тож адресу можна вписати одразу.
-
-6. **Save and Deploy**. Через 1–2 хвилини сайт буде на `https://назва-проєкту.pages.dev`.
+6. **Domains** → увімкніть **workers.dev** для Production. Сайт буде на `https://photographer.valeriia-yarzhemska.workers.dev`.
 
 Далі все автоматично: **кожен `git push` у `main` перезбирає й оновлює сайт**.
 
@@ -77,19 +76,19 @@ git push
    - Вставте його в `googleSiteVerification` у `src/config/site.ts`, зробіть push і натисніть **Verify**.
    - **Sitemaps** → додайте `sitemap.xml`.
 2. **Google Business Profile** ([business.google.com](https://business.google.com)): картка «Фотограф» у Хмельницькому, з посиланням на сайт. Для локальних запитів на кшталт «фотограф Хмельницький» це дає більше, ніж будь-яке SEO.
-3. Посилання в шапці Instagram: `https://назва-проєкту.pages.dev/uk/`.
+3. Посилання в шапці Instagram: `https://photographer.valeriia-yarzhemska.workers.dev/uk/`.
 
 ## 5. Свій домен (необов'язково, ~$10–15 на рік)
 
-Адреса `*.pages.dev` безкоштовна назавжди. Якщо захочеться свій домен, наприклад `yarzhemska.com`:
+Адреса `*.workers.dev` безкоштовна назавжди. Якщо захочеться свій домен, наприклад `yarzhemska.com`:
 
 1. Купіть домен, найпростіше в Cloudflare (**Domain Registration**): там ціна без націнки.
-2. У проєкті Pages → **Custom domains** → **Set up a domain**.
-3. Змініть `NEXT_PUBLIC_SITE_URL` на новий домен і перезапустіть деплой (**Deployments** → **Retry deployment**).
+2. У проєкті → **Domains** → **Add Domain**.
+3. Змініть `NEXT_PUBLIC_SITE_URL` на новий домен і перезапустіть деплой (**Deployments** → перезапустіть останню збірку).
 
 ## 6. Статистика відвідувань (безкоштовно, без cookie-банера)
 
-Проєкт Pages → **Metrics** → **Web Analytics** → **Enable**. Видно кількість переглядів, джерела трафіку (Instagram, Google) і країни.
+**Web Analytics** у меню акаунта → додайте сайт. Видно кількість переглядів, джерела трафіку (Instagram, Google) і країни.
 
 ## Якщо збірка впала
 

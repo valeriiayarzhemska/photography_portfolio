@@ -1,0 +1,14 @@
+// Cloudflare Worker that serves the static site from out/ (built by `pnpm build`).
+// No server code: every request is answered from the files.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "photographer",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    // Pages live at /uk/…/index.html: /uk/portfolio → /uk/portfolio/.
+    "html_handling": "auto-trailing-slash",
+    // Unknown addresses get out/404.html with a 404 status.
+    "not_found_handling": "404-page",
+  },
+}

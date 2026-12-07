@@ -2,7 +2,7 @@
 
 A bilingual (Ukrainian / English) portfolio and booking site for my photography work: catalogs, lookbooks and campaigns for fashion brands, model tests and personal shoots in Khmelnytskyi, Lviv, Kyiv and Warsaw.
 
-> 📸 It's a static Next.js site hosted for free on Cloudflare Pages. There's no server and no database, and it costs nothing to run.
+> 📸 It's a static Next.js site hosted for free on Cloudflare (a Worker with static assets). There's no server and no database, and it costs nothing to run.
 
 <!-- TODO: add screenshots once real photos are in: docs/screenshots/desktop.jpg, docs/screenshots/mobile.jpg -->
 
@@ -28,7 +28,7 @@ A bilingual (Ukrainian / English) portfolio and booking site for my photography 
 - **next/font**: Unbounded and Manrope, self-hosted at build time with Cyrillic subsets
 - **sharp** for the image pipeline
 - ESLint (`eslint-config-next`) and Prettier (sorted imports, Tailwind class order)
-- **Cloudflare Pages** for hosting
+- **Cloudflare Workers** (static assets) for hosting
 
 ## Project structure
 
@@ -83,7 +83,7 @@ Copy `.env.example` to `.env.local` if you want production-like canonical URLs l
 
 The site is plain static files, so it never sleeps and needs no paid plan. Step by step (in Ukrainian): [docs/DEPLOY.md](docs/DEPLOY.md).
 
-In short: Cloudflare Pages → Connect to Git → build command `pnpm build`, output directory `out`, env `NEXT_PUBLIC_SITE_URL` and `NODE_VERSION=24`. Every push to `main` redeploys.
+In short: a Cloudflare Worker with static assets (`wrangler.jsonc` serves `out/`), connected to this repo. Build command `pnpm build`, deploy command `npx wrangler deploy`, build variables `NODE_VERSION=24` and `PNPM_VERSION=11.23.0`. Every push to `main` redeploys. Live at https://photographer.valeriia-yarzhemska.workers.dev.
 
 ## Design
 
